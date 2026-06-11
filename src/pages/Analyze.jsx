@@ -165,7 +165,7 @@ export default function Analyze() {
           {/* ── Cash Flow Forecast ── */}
 <div>
   <p className="section-label mb-5">Cash Flow Forecast</p>
-  <CashflowDashboard />
+  <CashflowDashboard data={results.debitCredit} />
 </div>
           {/* ── Risk Analysis ── */}
           <div>
