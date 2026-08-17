@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Private banking / financial data
+*.pdf
+*.xls
+*.xlsx
+*.csv
+*.zip
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated / experimental data
+data/dataset/
+data/processed/
+outputs/
+models/
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+
+# Logs
+*.log
+
+# GNN module local environment and generated/private data
+gnn_fraud_intelligence/.venv/
+gnn_fraud_intelligence/data/dataset/
+gnn_fraud_intelligence/data/processed/
